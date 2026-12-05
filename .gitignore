@@ -1,0 +1,18 @@
+# Notebooks
+.ipynb_checkpoints/
+executed.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
