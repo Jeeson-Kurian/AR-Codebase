@@ -1,5 +1,7 @@
 # Real-time AR hairstyle overlay
 
+> **How this was built:** Built with AI pair-programming (Claude Code). Architecture, design decisions and testing are my own. — Jeeson Kurian
+
 This computer vision project fits a hairstyle to a moving face in a webcam feed. MediaPipe Face Mesh locates the forehead and temples. Their separation sets the overlay width, and the angle between the temples rotates the hairstyle as the head tilts.
 
 **[Watch the 11-style demo](FinalVideo-11Styles_Metrices.mp4)** · [View the project slides](Final-AR_smallProject.pptx)
